@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f7fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e6f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  
+  <!-- MagPower Device on left -->
+  <g transform="translate(80, 80)">
+    <rect x="0" y="0" width="80" height="120" rx="15" fill="#888" stroke="#555" stroke-width="2"/>
+    <circle cx="40" cy="40" r="25" fill="none" stroke="#00d4ff" stroke-width="4"/>
+    <circle cx="40" cy="40" r="20" fill="#0099cc" opacity="0.3"/>
+  </g>
+  
+  <!-- Wireless Charging Wave -->
+  <g opacity="0.7">
+    <circle cx="160" cy="140" r="30" fill="none" stroke="#00d4ff" stroke-width="2" stroke-dasharray="5,5">
+      <animate attributeName="r" from="30" to="60" dur="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.8" to="0" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="160" cy="140" r="30" fill="none" stroke="#00d4ff" stroke-width="2" stroke-dasharray="5,5">
+      <animate attributeName="r" from="30" to="60" dur="2s" repeatCount="indefinite" begin="0.5s" />
+      <animate attributeName="opacity" from="0.8" to="0" dur="2s" repeatCount="indefinite" begin="0.5s" />
+    </circle>
+  </g>
+  
+  <!-- Phone on right -->
+  <g transform="translate(240, 60)">
+    <rect x="0" y="0" width="70" height="130" rx="12" fill="#1a1a2e" stroke="#0099cc" stroke-width="2"/>
+    <rect x="5" y="5" width="60" height="100" fill="#00d4ff" opacity="0.3"/>
+    <circle cx="35" cy="125" r="5" fill="#333"/>
+    
+    <!-- Charging indicator -->
+    <g>
+      <circle cx="35" cy="30" r="15" fill="none" stroke="#00d4ff" stroke-width="2"/>
+      <text x="35" y="35" font-size="12" font-weight="bold" fill="#00d4ff" text-anchor="middle">⚡</text>
+    </g>
+  </g>
+  
+  <!-- Connection Line -->
+  <line x1="160" y1="140" x2="160" y2="140" stroke="#00d4ff" stroke-width="3" opacity="0.5">
+    <animate attributeName="x1" from="150" to="240" dur="1.5s" repeatCount="indefinite" />
+  </line>
+  
+  <!-- Labels -->
+  <text x="120" y="250" font-size="14" font-weight="bold" fill="#0099cc" text-anchor="middle">20W Wireless Charging</text>
+  <text x="120" y="280" font-size="12" fill="#666" text-anchor="middle">Pengisian Tanpa Kabel Lebih Cepat</text>
+</svg>

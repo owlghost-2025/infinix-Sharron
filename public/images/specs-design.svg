@@ -1,0 +1,33 @@
+<svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="specGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f9fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8eef5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="300" height="250" fill="url(#specGrad)"/>
+  
+  <!-- Device Side View -->
+  <g transform="translate(50, 40)">
+    <!-- Main Body -->
+    <rect x="0" y="0" width="200" height="120" rx="20" fill="#d0d0d0" stroke="#888" stroke-width="2"/>
+    
+    <!-- Internal Components -->
+    <rect x="20" y="20" width="160" height="40" fill="#888" stroke="#555" stroke-width="1"/>
+    <rect x="20" y="70" width="160" height="30" fill="#888" stroke="#555" stroke-width="1"/>
+    
+    <!-- Wireless Coil -->
+    <circle cx="100" cy="35" r="30" fill="none" stroke="#00d4ff" stroke-width="3" opacity="0.6"/>
+    
+    <!-- USB Port -->
+    <rect x="85" y="100" width="30" height="12" fill="#333" stroke="#555" stroke-width="1"/>
+    
+    <!-- Thickness Indicator -->
+    <line x1="0" y1="120" x2="0" y2="155" stroke="#00d4ff" stroke-width="2"/>
+    <line x1="0" y1="155" x2="15" y2="155" stroke="#00d4ff" stroke-width="2"/>
+    <line x1="200" y1="120" x2="200" y2="155" stroke="#00d4ff" stroke-width="2"/>
+    <line x1="185" y1="155" x2="200" y2="155" stroke="#00d4ff" stroke-width="2"/>
+    <text x="100" y="175" font-size="12" font-weight="bold" fill="#00d4ff" text-anchor="middle">Ultra Slim</text>
+  </g>
+</svg>

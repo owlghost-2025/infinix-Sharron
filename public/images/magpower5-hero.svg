@@ -1,0 +1,50 @@
+<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Product Background -->
+  <defs>
+    <linearGradient id="productGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f4f8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b3d9e8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0e0e0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#888888;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#333333;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="400" fill="url(#productGradient)"/>
+  
+  <!-- Power Bank Body (rounded rectangular) -->
+  <rect x="50" y="80" width="200" height="240" rx="30" fill="url(#metalGradient)" stroke="#555" stroke-width="2"/>
+  
+  <!-- Top Section Highlight -->
+  <ellipse cx="150" cy="100" rx="95" ry="30" fill="#f5f5f5" opacity="0.6"/>
+  
+  <!-- Magnetic Ring -->
+  <circle cx="150" cy="150" r="60" fill="none" stroke="#00d4ff" stroke-width="8" opacity="0.8"/>
+  <circle cx="150" cy="150" r="50" fill="none" stroke="#0099cc" stroke-width="2" opacity="0.5" stroke-dasharray="5,5"/>
+  
+  <!-- Center Circle Design -->
+  <circle cx="150" cy="150" r="40" fill="none" stroke="#00d4ff" stroke-width="6" opacity="0.6"/>
+  <circle cx="150" cy="150" r="30" fill="rgba(0, 212, 255, 0.1)"/>
+  
+  <!-- Infinix Logo -->
+  <text x="150" y="160" font-size="20" font-weight="bold" fill="#0099cc" text-anchor="middle" font-family="Arial">∞</text>
+  
+  <!-- USB Port -->
+  <rect x="130" y="320" width="40" height="15" rx="3" fill="#333" stroke="#555" stroke-width="1"/>
+  <rect x="132" y="322" width="36" height="11" fill="#1a1a1a"/>
+  
+  <!-- Status Lights -->
+  <circle cx="80" cy="240" r="4" fill="#ff6b6b"/>
+  <circle cx="80" cy="260" r="4" fill="#ffd93d"/>
+  <circle cx="80" cy="280" r="4" fill="#6bcf7f"/>
+  
+  <!-- Design Elements -->
+  <rect x="60" y="110" width="8" height="180" rx="4" fill="#00d4ff" opacity="0.3"/>
+  <rect x="232" y="110" width="8" height="180" rx="4" fill="#00d4ff" opacity="0.3"/>
+  
+  <!-- Text Label -->
+  <text x="150" y="370" font-size="18" font-weight="bold" fill="#0099cc" text-anchor="middle" font-family="Arial">MAGPOWER 5</text>
+</svg>
